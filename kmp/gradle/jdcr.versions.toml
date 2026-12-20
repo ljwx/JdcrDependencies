@@ -1,0 +1,40 @@
+[versions]
+sdk = "2026.12.20.1"
+
+[libraries]
+# 共享模块，按需选用。请核对目标平台。
+base = { module = "com.github.ljwx.JdcrDevBase:base", version.ref = "sdk" }
+logs = { module = "com.github.ljwx.jdcrlog:jdcrlog", version.ref = "sdk" }
+database = { module = "com.github.ljwx.JdcrDatabase:jdcrdatabase", version.ref = "sdk" }
+media-contract = { module = "com.github.ljwx.JdcrDatabase:media-contract", version.ref = "sdk" }
+permissions = { module = "com.github.ljwx.JdcrPermissions:permissions", version.ref = "sdk" }
+files = { module = "com.github.ljwx.JdcrFile:file-core", version.ref = "sdk" }
+radio = { module = "com.github.ljwx.JdcrBleCommon:ble-core", version.ref = "sdk" }
+audio = { module = "com.github.ljwx.JdcrAudioRecord:audio-core", version.ref = "sdk" }
+camera = { module = "com.github.ljwx.JdcrCameraCommon:camera-core", version.ref = "sdk" }
+webview = { module = "com.github.jdcr:jdcrhybrid", version.ref = "sdk" }
+webview-compose = { module = "com.github.jdcr:hybrid-compose", version.ref = "sdk" }
+http = { module = "com.github.ljwx.jdcrhttp:jdcrhttp-core", version.ref = "sdk" }
+transfer = { module = "com.github.ljwx.jdcrhttp:jdcrtransfer", version.ref = "sdk" }
+mqtt = { module = "com.github.ljwx.jdcrhttp:jdcrmqtt", version.ref = "sdk" }
+websocket = { module = "com.github.ljwx.jdcrhttp:jdcrwebsocket", version.ref = "sdk" }
+player = { module = "com.github.ljwx.mediaplayer:jdcrmediaplayer", version.ref = "sdk" }
+player-compose = { module = "com.github.ljwx.mediaplayer:player-compose", version.ref = "sdk" }
+images = { module = "com.github.ljwx.JdcrImage:image-core", version.ref = "sdk" }
+image-processing = { module = "com.github.ljwx.JdcrImage:image-processing", version.ref = "sdk" }
+image-compose = { module = "com.github.ljwx.JdcrImage:image-compose", version.ref = "sdk" }
+navigation = { module = "com.github.ljwx.JdcrCompose:jdcrnavigation", version.ref = "sdk" }
+refresh = { module = "com.github.ljwx.JdcrCompose:jdcrpullrefresh", version.ref = "sdk" }
+loadmore = { module = "com.github.ljwx.JdcrCompose:jdcrloadmore", version.ref = "sdk" }
+multistate = { module = "com.github.ljwx.JdcrCompose:jdcrmultistate", version.ref = "sdk" }
+
+# Android 平台适配
+android-files = { module = "com.github.jdcr:JdcrFile", version.ref = "sdk" }
+android-ble = { module = "com.github.jdcr:bluetooth", version.ref = "sdk" }
+android-server = { module = "com.github.jdcr:jdcrbleserver", version.ref = "sdk" }
+android-camera = { module = "com.github.jdcr:camerabase", version.ref = "sdk" }
+android-qr = { module = "com.github.jdcr:cameraqrcode", version.ref = "sdk" }
+android-gesture = { module = "com.github.jdcr:cameragesture", version.ref = "sdk" }
+android-recorder = { module = "com.github.jdcr:audiorecord", version.ref = "sdk" }
+android-sherpa = { module = "com.github.jdcr:jdcrsherpa", version.ref = "sdk" }
+android-playerView = { module = "com.github.ljwx.mediaplayer:player-view", version.ref = "sdk" }
